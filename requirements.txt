@@ -1,0 +1,7 @@
+streamlit
+sentence-transformers==2.6.1
+transformers==4.40.2
+tokenizers==0.19.1
+pdfplumber
+numpy
+pandas
